@@ -1,0 +1,98 @@
+{
+  "toolscriptVersion": "1.0.0",
+  "version": "43.0.9",
+  "pageUuid": "245344e2-c766-11f0-bb21-1bc96cbdeaf3",
+  "appTemplate": {
+    "appThemeId": 174016,
+    "pageCodeFolders": {
+      "object": {
+        "refunds": {
+          "array": []
+        },
+        "customer": {
+          "array": []
+        },
+        "branch": {
+          "array": []
+        },
+        "mortgage": {
+          "array": []
+        },
+        "uploadPaystub": {
+          "array": []
+        },
+        "transformer1": {
+          "array": []
+        },
+        "loanProcessingStatus": {
+          "array": []
+        },
+        "submitLoanApplication": {
+          "array": []
+        },
+        "submitPaystub": {
+          "array": []
+        },
+        "loanAppState": {
+          "array": []
+        },
+        "setPersonalInfo": {
+          "array": []
+        },
+        "getLoansByBranch": {
+          "array": []
+        },
+        "getLoanApplications": {
+          "array": []
+        },
+        "getPaystubsMetadata": {
+          "array": []
+        },
+        "chatPrompter": {
+          "array": []
+        },
+        "interna_homepage": {
+          "array": []
+        },
+        "internal_homepage": {
+          "array": []
+        }
+      }
+    },
+    "customComponentCollections": {
+      "array": [
+        {
+          "object": {
+            "collectionName": "ApprovalFlow",
+            "collectionRevisionUuid": "e75b512d-335f-4af5-b50d-c2b7aff7df67",
+            "collectionUuid": "b1bc350f-c422-4abb-be9f-07c58f3f108a"
+          }
+        },
+        {
+          "object": {
+            "collectionName": "Lib",
+            "collectionRevisionUuid": "32e84a41-2db5-4036-9eb4-7d696cef92dd",
+            "collectionUuid": "c5596bef-d239-4500-a920-72b146f4ecec"
+          }
+        }
+      ]
+    },
+    "rootScreen": "internal_homepage",
+    "appThemeName": "Galapagos",
+    "version": "3.310.0",
+    "internationalizationSettings": {
+      "object": {
+        "internationalizationEnabled": true,
+        "internationalizationFiles": {
+          "array": [
+            "expenses.json",
+            "expenses.es.json",
+            "translations.json",
+            "translations-es.json"
+          ]
+        }
+      }
+    },
+    "experimentalDataTabEnabled": true
+  }
+}

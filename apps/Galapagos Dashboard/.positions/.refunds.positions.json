@@ -1,0 +1,557 @@
+{
+  "button35": {
+    "height": 1
+  },
+  "button36": {
+    "container": "container36",
+    "rowGroup": "header",
+    "subcontainer": "00030",
+    "row": 0,
+    "col": 9,
+    "height": 1,
+    "stackPosition": {
+      "object": {
+        "ordinal": 3,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "button37": {
+    "container": "container37",
+    "rowGroup": "header",
+    "subcontainer": "00030",
+    "row": 0,
+    "col": 8,
+    "height": 0.8,
+    "width": 4
+  },
+  "container36": {
+    "row": 1,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "container37": {
+    "subcontainer": "splitPaneFrame1",
+    "row": 14,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "containerTitle31": {
+    "container": "container37",
+    "rowGroup": "header",
+    "subcontainer": "00030",
+    "height": 0.6,
+    "width": 8
+  },
+  "customerDetailsContainer": {
+    "subcontainer": "splitPaneFrame1",
+    "row": 0,
+    "col": 6,
+    "height": 14,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "customerDetailsKeyValue": {
+    "container": "customerDetailsContainer",
+    "subcontainer": "00030",
+    "row": 2.2,
+    "height": -17,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "customerDetailsTitle": {
+    "container": "customerDetailsContainer",
+    "rowGroup": "header",
+    "subcontainer": "00030",
+    "height": 1.2,
+    "width": 12
+  },
+  "customerMessageTextArea": {
+    "container": "container37",
+    "subcontainer": "00030",
+    "row": 7,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "date1": {
+    "container": "container36",
+    "subcontainer": "00030",
+    "row": 0,
+    "col": 4,
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "divider1": {
+    "container": "orderDetailsContainer",
+    "subcontainer": "00030",
+    "row": 0.8,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "divider2": {
+    "container": "orderDetailsContainer",
+    "subcontainer": "00030",
+    "row": 1.6,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "divider3": {
+    "container": "customerDetailsContainer",
+    "subcontainer": "00030",
+    "row": 0.8,
+    "height": 0.2,
+    "width": 12
+  },
+  "divider4": {
+    "container": "container37",
+    "subcontainer": "00030",
+    "row": 0.8,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 4,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "divider5": {
+    "container": "container37",
+    "subcontainer": "00030",
+    "row": 5.8,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 5,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "highValueBadge": {
+    "container": "orderDetailsContainer",
+    "subcontainer": "00030",
+    "row": 2.4,
+    "height": 3.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 4,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "image14": {
+    "container": "container37",
+    "subcontainer": "00030",
+    "col": 5,
+    "height": 0.6,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "internalNotesTextArea": {
+    "container": "container37",
+    "subcontainer": "00030",
+    "row": 6,
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 3,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "itemCountStatistic": {
+    "container": "orderDetailsContainer",
+    "subcontainer": "00030",
+    "col": 6,
+    "height": 0,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 6,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "multiselect1": {
+    "container": "container36",
+    "subcontainer": "00030",
+    "row": 0,
+    "col": 8,
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "orderDetailsContainer": {
+    "subcontainer": "splitPaneFrame1",
+    "row": 0,
+    "height": 14,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "orderDetailsKeyValue": {
+    "container": "orderDetailsContainer",
+    "subcontainer": "00030",
+    "row": 1,
+    "height": -25,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 3,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "orderDetailsTitle": {
+    "container": "orderDetailsContainer",
+    "rowGroup": "header",
+    "subcontainer": "00030",
+    "height": 1.2,
+    "width": 12
+  },
+  "orderTotalStatistic": {
+    "container": "orderDetailsContainer",
+    "subcontainer": "00030",
+    "height": 0,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 5,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "policyHeading": {
+    "container": "container37",
+    "subcontainer": "00030",
+    "row": 2.2,
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 13,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "policyText": {
+    "container": "container37",
+    "subcontainer": "00030",
+    "row": 2.8,
+    "height": 2.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 12,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "rationaleHeading": {
+    "container": "container37",
+    "subcontainer": "00030",
+    "row": 1,
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 9,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "rationaleText": {
+    "container": "container37",
+    "subcontainer": "00030",
+    "row": 1.6,
+    "height": 2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 8,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "recommendedActionSelect": {
+    "container": "container37",
+    "subcontainer": "00030",
+    "row": 0.6,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "refundRateStatistic": {
+    "container": "customerDetailsContainer",
+    "subcontainer": "00030",
+    "col": 6,
+    "height": 0,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "riskHeading": {
+    "container": "container37",
+    "subcontainer": "00030",
+    "row": 3.4,
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 7,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "riskText": {
+    "container": "container37",
+    "subcontainer": "00030",
+    "row": 4,
+    "height": 3,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 6,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "submitRecommendationButton": {
+    "container": "container37",
+    "rowGroup": "footer",
+    "subcontainer": "00030",
+    "height": 1,
+    "width": 12
+  },
+  "table1": {
+    "container": "container36",
+    "subcontainer": "00030",
+    "row": 0.2,
+    "height": 13,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 4,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "text115": {
+    "container": "container36",
+    "rowGroup": "header",
+    "subcontainer": "00030",
+    "row": 0,
+    "height": 0.6,
+    "width": 9,
+    "stackPosition": {
+      "object": {
+        "ordinal": 7,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "text116": {
+    "container": "orderDetailsContainer",
+    "subcontainer": "00030",
+    "row": 1.8,
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "textInput1": {
+    "container": "container36",
+    "subcontainer": "00030",
+    "row": 0,
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 3,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "totalRefundsStatistic": {
+    "container": "customerDetailsContainer",
+    "subcontainer": "00030",
+    "height": 0,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "uncertaintiesHeading": {
+    "container": "container37",
+    "subcontainer": "00030",
+    "row": 4.6,
+    "height": 0.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 11,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "uncertaintiesText": {
+    "container": "container37",
+    "subcontainer": "00030",
+    "row": 5.2,
+    "height": 1.6,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 10,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  }
+}
